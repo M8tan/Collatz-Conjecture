@@ -60,7 +60,6 @@ func main() {
 		}
 	}
 	fmt.Printf("\nShortest path: %d for number %d\nLongest path: %d for number %d\n", lowestdepth, lowestdepthindex, highestdepth, highestdepthindex)
-
 }
 
 // cd C:\Projects\Bootcamp\Go\CollatzConjecture
